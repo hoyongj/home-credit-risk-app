@@ -13,7 +13,7 @@ const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf-8')
 
 const routes = {
   '/': 'index.html',
-  '/predict': 'predict/index.html',
+  '/predict': 'predict.html',
 }
 
 for (const [url, file] of Object.entries(routes)) {
